@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1115">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="로또 스캔">
+<title>로또 스캔</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>로또 스캔</h1>
+  <span id="dataInfo" class="muted small"></span>
+</header>
+
+<main>
+  <!-- 스캔 -->
+  <section id="scanView">
+    <div class="viewer" id="viewer">
+      <video id="video" playsinline muted autoplay></video>
+      <div class="frame"><span></span></div>
+      <div class="viewer-msg" id="viewerMsg">카메라를 켜면 QR을 자동으로 읽어요</div>
+      <div class="viewer-tools" id="viewerTools" hidden>
+        <button id="torchBtn" class="chip" hidden>플래시</button>
+        <label id="zoomWrap" class="chip" hidden>확대 <input id="zoom" type="range" min="1" max="1" step="0.1" value="1"></label>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="camBtn" class="btn primary">카메라로 스캔</button>
+      <label class="btn" id="photoBtn">
+        사진 찍어서 확인
+        <input id="photoInput" type="file" accept="image/*" capture="environment" hidden>
+      </label>
+    </div>
+    <p class="hint" id="hint">QR이 화면 가운데 네모 안에 들어오게, 15~20cm 거리에서 비춰주세요.</p>
+
+    <details class="manual">
+      <summary>직접 입력</summary>
+      <div class="manual-body">
+        <label>QR 내용 붙여넣기
+          <input id="qrText" type="text" placeholder="http://qr.dhlottery.co.kr/?v=..." autocomplete="off">
+        </label>
+        <button id="qrTextBtn" class="btn small">확인</button>
+        <hr>
+        <label>로또 회차 <input id="mRound" type="number" inputmode="numeric" placeholder="예: 1254"></label>
+        <label>번호 6개 <input id="mNums" type="text" inputmode="numeric" placeholder="예: 1 2 9 10 13 19"></label>
+        <button id="mLottoBtn" class="btn small">로또 확인</button>
+        <hr>
+        <label>연금복권 회차 <input id="pRound" type="number" inputmode="numeric" placeholder="예: 345"></label>
+        <div class="row">
+          <label>조 <input id="pGroup" type="number" inputmode="numeric" min="1" max="5" placeholder="4"></label>
+          <label>번호 6자리 <input id="pNum" type="text" inputmode="numeric" maxlength="6" placeholder="846800"></label>
+        </div>
+        <button id="mPensionBtn" class="btn small">연금복권 확인</button>
+      </div>
+    </details>
+  </section>
+
+  <!-- 결과 -->
+  <section id="resultView" hidden>
+    <div id="result"></div>
+    <div class="actions">
+      <button id="againBtn" class="btn primary">다른 용지 스캔</button>
+    </div>
+  </section>
+
+  <!-- 기록 -->
+  <section id="historyView">
+    <h2>최근 확인</h2>
+    <ul id="history" class="history"></ul>
+    <p class="muted small" id="historyEmpty">아직 확인한 용지가 없어요. 기록은 이 휴대폰에만 남아요.</p>
+  </section>
+
+  <details class="help">
+    <summary>스캔이 잘 안 될 때</summary>
+    <ol>
+      <li><b>사진 찍어서 확인</b>을 눌러 아이폰 기본 카메라로 찍으면 초점이 더 잘 맞아요. 사진은 저장되지 않아요.</li>
+      <li>어두우면 플래시 버튼(지원되는 기기만)을 켜거나 밝은 곳으로 옮겨주세요.</li>
+      <li>Claude 앱 안에서는 카메라가 막힐 수 있어요. 그럴 땐 사진 모드를 쓰거나 사파리로 여세요.</li>
+      <li><b>단축어로 바로 열기</b>: 단축어 앱 → 새 단축어 → "QR/바코드 스캔" 추가 → "URL 인코딩" 추가 → "URL 열기"에 <code id="shortcutUrl"></code> 뒤에 인코딩된 텍스트를 붙이면, 아이폰 기본 스캐너로 읽고 이 앱에서 결과를 봐요.</li>
+    </ol>
+  </details>
+</main>
+
+<footer class="muted small">
+  당첨번호는 동행복권·네이버·공개 데이터를 교차검증해요. 최종 확인은 <a href="https://www.dhlottery.co.kr" target="_blank" rel="noopener">동행복권</a>에서 하세요.
+</footer>
+
+<canvas id="canvas" hidden></canvas>
+<script src="vendor/zxing-reader.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

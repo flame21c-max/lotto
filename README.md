@@ -35,3 +35,16 @@
 ```
 python collector/collect.py
 ```
+
+## 스캔 앱 (3단계)
+
+`index.html` + `app.js` + `lottery.js`. 아이폰 사파리에서 열고 공유 → 홈 화면에 추가하면 앱처럼 써요.
+
+| 방법 | 언제 |
+|---|---|
+| 카메라로 스캔 | 기본. 화면 가운데에 QR을 비추면 자동 인식 (ZXing WebAssembly) |
+| 사진 찍어서 확인 | 실시간 인식이 안 되거나 Claude 앱 안에서 열었을 때. 사진은 저장 안 함 |
+| 단축어 | 아이폰 기본 스캐너로 읽고 `?qr=` 주소로 이 앱 열기 |
+| 직접 입력 | QR이 훼손됐을 때 |
+
+판정 로직 테스트: `node tests/lottery.test.mjs`
