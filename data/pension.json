@@ -1,0 +1,1612 @@
+{
+ "kind": "pension",
+ "updated_at": "2026-12-18T10:15:29+09:00",
+ "latest_round": 346,
+ "prize_table": {
+  "1": {
+   "label": "1등",
+   "amount_text": "월 700만원 × 20년",
+   "monthly": 7000000,
+   "months": 240
+  },
+  "2": {
+   "label": "2등",
+   "amount_text": "월 100만원 × 10년",
+   "monthly": 1000000,
+   "months": 120
+  },
+  "3": {
+   "label": "3등",
+   "amount_text": "100만원",
+   "amount": 1000000
+  },
+  "4": {
+   "label": "4등",
+   "amount_text": "10만원",
+   "amount": 100000
+  },
+  "5": {
+   "label": "5등",
+   "amount_text": "5만원",
+   "amount": 50000
+  },
+  "6": {
+   "label": "6등",
+   "amount_text": "5천원",
+   "amount": 5000
+  },
+  "7": {
+   "label": "7등",
+   "amount_text": "1천원",
+   "amount": 1000
+  },
+  "bonus": {
+   "label": "보너스",
+   "amount_text": "월 100만원 × 10년",
+   "monthly": 1000000,
+   "months": 120
+  }
+ },
+ "rounds": {
+  "346": {
+   "round": 346,
+   "date": "2026-12-17",
+   "group": 2,
+   "number": "658144",
+   "bonus": "733563",
+   "winners": {
+    "1": 1,
+    "2": 5,
+    "3": 50,
+    "4": 655,
+    "5": 6376,
+    "6": 60660,
+    "7": 638794,
+    "bonus": 9
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "345": {
+   "round": 345,
+   "date": "2026-12-10",
+   "group": 4,
+   "number": "408182",
+   "bonus": "682465",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 81,
+    "4": 639,
+    "5": 6749,
+    "6": 64466,
+    "7": 638885,
+    "bonus": 5
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "344": {
+   "round": 344,
+   "date": "2026-12-03",
+   "group": 2,
+   "number": "980317",
+   "bonus": "023986",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 78,
+    "4": 640,
+    "5": 6943,
+    "6": 67208,
+    "7": 653915,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "343": {
+   "round": 343,
+   "date": "2026-11-26",
+   "group": 1,
+   "number": "574169",
+   "bonus": "152448",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 77,
+    "4": 581,
+    "5": 6615,
+    "6": 64118,
+    "7": 635538,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "342": {
+   "round": 342,
+   "date": "2026-11-19",
+   "group": 4,
+   "number": "051131",
+   "bonus": "857332",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 69,
+    "4": 549,
+    "5": 6612,
+    "6": 66038,
+    "7": 650159,
+    "bonus": 6
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "341": {
+   "round": 341,
+   "date": "2026-11-12",
+   "group": 3,
+   "number": "194929",
+   "bonus": "783820",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 65,
+    "4": 726,
+    "5": 6561,
+    "6": 65096,
+    "7": 636405,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "340": {
+   "round": 340,
+   "date": "2026-11-05",
+   "group": 4,
+   "number": "194892",
+   "bonus": "288615",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 76,
+    "4": 691,
+    "5": 6415,
+    "6": 63105,
+    "7": 649391,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "339": {
+   "round": 339,
+   "date": "2026-10-29",
+   "group": 3,
+   "number": "136515",
+   "bonus": "617511",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 74,
+    "4": 740,
+    "5": 6711,
+    "6": 66894,
+    "7": 651808,
+    "bonus": 4
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "338": {
+   "round": 338,
+   "date": "2026-10-22",
+   "group": 1,
+   "number": "354154",
+   "bonus": "548210",
+   "winners": {
+    "1": 1,
+    "2": 4,
+    "3": 61,
+    "4": 613,
+    "5": 6648,
+    "6": 65854,
+    "7": 652939,
+    "bonus": 6
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "337": {
+   "round": 337,
+   "date": "2026-10-15",
+   "group": 3,
+   "number": "668912",
+   "bonus": "951744",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 67,
+    "4": 646,
+    "5": 6690,
+    "6": 67296,
+    "7": 656503,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "336": {
+   "round": 336,
+   "date": "2026-10-08",
+   "group": 5,
+   "number": "791034",
+   "bonus": "926018",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 67,
+    "4": 678,
+    "5": 6388,
+    "6": 65663,
+    "7": 654245,
+    "bonus": 7
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "335": {
+   "round": 335,
+   "date": "2026-10-01",
+   "group": 4,
+   "number": "259311",
+   "bonus": "799723",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 58,
+    "4": 650,
+    "5": 6614,
+    "6": 63649,
+    "7": 651915,
+    "bonus": 5
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "334": {
+   "round": 334,
+   "date": "2026-09-24",
+   "group": 2,
+   "number": "956029",
+   "bonus": "022049",
+   "winners": {
+    "1": 1,
+    "2": 4,
+    "3": 71,
+    "4": 668,
+    "5": 6416,
+    "6": 68633,
+    "7": 667816,
+    "bonus": 5
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "333": {
+   "round": 333,
+   "date": "2026-09-17",
+   "group": 4,
+   "number": "008973",
+   "bonus": "050305",
+   "winners": {
+    "1": 1,
+    "2": 5,
+    "3": 79,
+    "4": 756,
+    "5": 6587,
+    "6": 66524,
+    "7": 656417,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "332": {
+   "round": 332,
+   "date": "2026-09-10",
+   "group": 4,
+   "number": "698740",
+   "bonus": "833539",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 77,
+    "4": 603,
+    "5": 6586,
+    "6": 63905,
+    "7": 632008,
+    "bonus": 6
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "331": {
+   "round": 331,
+   "date": "2026-09-03",
+   "group": 3,
+   "number": "439582",
+   "bonus": "043537",
+   "winners": {
+    "1": 2,
+    "2": 4,
+    "3": 55,
+    "4": 690,
+    "5": 6620,
+    "6": 63651,
+    "7": 636506,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "330": {
+   "round": 330,
+   "date": "2026-08-27",
+   "group": 4,
+   "number": "125905",
+   "bonus": "493800",
+   "winners": {
+    "1": 2,
+    "2": 6,
+    "3": 86,
+    "4": 608,
+    "5": 6184,
+    "6": 60881,
+    "7": 649593,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "329": {
+   "round": 329,
+   "date": "2026-08-20",
+   "group": 3,
+   "number": "642752",
+   "bonus": "214026",
+   "winners": {
+    "1": 1,
+    "2": 4,
+    "3": 77,
+    "4": 681,
+    "5": 6632,
+    "6": 63564,
+    "7": 627604,
+    "bonus": 6
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "328": {
+   "round": 328,
+   "date": "2026-08-13",
+   "group": 3,
+   "number": "644513",
+   "bonus": "177237",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 54,
+    "4": 700,
+    "5": 6820,
+    "6": 65760,
+    "7": 644155,
+    "bonus": 7
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "327": {
+   "round": 327,
+   "date": "2026-08-06",
+   "group": 3,
+   "number": "221540",
+   "bonus": "727161",
+   "winners": {
+    "1": 0,
+    "2": 0,
+    "3": 68,
+    "4": 721,
+    "5": 6328,
+    "6": 60265,
+    "7": 602984,
+    "bonus": 5
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "326": {
+   "round": 326,
+   "date": "2026-07-30",
+   "group": 2,
+   "number": "502733",
+   "bonus": "399616",
+   "winners": {
+    "1": 1,
+    "2": 4,
+    "3": 59,
+    "4": 704,
+    "5": 6415,
+    "6": 62569,
+    "7": 638698,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "325": {
+   "round": 325,
+   "date": "2026-07-23",
+   "group": 3,
+   "number": "011391",
+   "bonus": "438906",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 51,
+    "4": 632,
+    "5": 6408,
+    "6": 62120,
+    "7": 632769,
+    "bonus": 2
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "324": {
+   "round": 324,
+   "date": "2026-07-16",
+   "group": 2,
+   "number": "485216",
+   "bonus": "061918",
+   "winners": {
+    "1": 1,
+    "2": 5,
+    "3": 73,
+    "4": 697,
+    "5": 6750,
+    "6": 65589,
+    "7": 638990,
+    "bonus": 6
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "323": {
+   "round": 323,
+   "date": "2026-07-09",
+   "group": 4,
+   "number": "604270",
+   "bonus": "945893",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 49,
+    "4": 666,
+    "5": 6591,
+    "6": 63767,
+    "7": 631743,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "322": {
+   "round": 322,
+   "date": "2026-07-02",
+   "group": 2,
+   "number": "119392",
+   "bonus": "696967",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 37,
+    "4": 625,
+    "5": 6860,
+    "6": 64311,
+    "7": 656127,
+    "bonus": 1
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "321": {
+   "round": 321,
+   "date": "2026-06-25",
+   "group": 5,
+   "number": "686709",
+   "bonus": "326599",
+   "winners": {
+    "1": 1,
+    "2": 4,
+    "3": 70,
+    "4": 590,
+    "5": 6649,
+    "6": 62032,
+    "7": 656798,
+    "bonus": 5
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "320": {
+   "round": 320,
+   "date": "2026-06-18",
+   "group": 5,
+   "number": "766487",
+   "bonus": "897760",
+   "winners": {
+    "1": 1,
+    "2": 5,
+    "3": 55,
+    "4": 719,
+    "5": 6646,
+    "6": 65443,
+    "7": 654658,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "319": {
+   "round": 319,
+   "date": "2026-06-11",
+   "group": 3,
+   "number": "201327",
+   "bonus": "632035",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 77,
+    "4": 631,
+    "5": 6777,
+    "6": 68637,
+    "7": 663707,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "318": {
+   "round": 318,
+   "date": "2026-06-04",
+   "group": 5,
+   "number": "401384",
+   "bonus": "981462",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 68,
+    "4": 755,
+    "5": 6873,
+    "6": 67120,
+    "7": 669851,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "317": {
+   "round": 317,
+   "date": "2026-05-28",
+   "group": 3,
+   "number": "827917",
+   "bonus": "719917",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 65,
+    "4": 663,
+    "5": 7119,
+    "6": 68316,
+    "7": 669940,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "316": {
+   "round": 316,
+   "date": "2026-05-21",
+   "group": 3,
+   "number": "331818",
+   "bonus": "449298",
+   "winners": {
+    "1": 1,
+    "2": 5,
+    "3": 73,
+    "4": 671,
+    "5": 7001,
+    "6": 69040,
+    "7": 677099,
+    "bonus": 6
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "315": {
+   "round": 315,
+   "date": "2026-05-14",
+   "group": 2,
+   "number": "537530",
+   "bonus": "358127",
+   "winners": {
+    "1": 2,
+    "2": 4,
+    "3": 69,
+    "4": 725,
+    "5": 7123,
+    "6": 68974,
+    "7": 683601,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "314": {
+   "round": 314,
+   "date": "2026-05-07",
+   "group": 2,
+   "number": "060727",
+   "bonus": "293160",
+   "winners": {
+    "1": 1,
+    "2": 5,
+    "3": 75,
+    "4": 722,
+    "5": 6779,
+    "6": 67745,
+    "7": 660701,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "313": {
+   "round": 313,
+   "date": "2026-04-30",
+   "group": 5,
+   "number": "726493",
+   "bonus": "882033",
+   "winners": {
+    "1": 1,
+    "2": 6,
+    "3": 72,
+    "4": 707,
+    "5": 6880,
+    "6": 66339,
+    "7": 681422,
+    "bonus": 8
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "312": {
+   "round": 312,
+   "date": "2026-04-23",
+   "group": 2,
+   "number": "861949",
+   "bonus": "974036",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 63,
+    "4": 692,
+    "5": 6721,
+    "6": 67634,
+    "7": 668996,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "311": {
+   "round": 311,
+   "date": "2026-04-16",
+   "group": 4,
+   "number": "382268",
+   "bonus": "117079",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 53,
+    "4": 628,
+    "5": 7043,
+    "6": 68369,
+    "7": 677002,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "310": {
+   "round": 310,
+   "date": "2026-04-09",
+   "group": 3,
+   "number": "056204",
+   "bonus": "331119",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 78,
+    "4": 664,
+    "5": 6798,
+    "6": 65528,
+    "7": 689809,
+    "bonus": 3
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "309": {
+   "round": 309,
+   "date": "2026-04-02",
+   "group": 4,
+   "number": "867549",
+   "bonus": "653843",
+   "winners": {
+    "1": 1,
+    "2": 5,
+    "3": 75,
+    "4": 738,
+    "5": 7210,
+    "6": 69725,
+    "7": 695978,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "308": {
+   "round": 308,
+   "date": "2026-03-26",
+   "group": 5,
+   "number": "920388",
+   "bonus": "752744",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 80,
+    "4": 705,
+    "5": 7116,
+    "6": 70052,
+    "7": 709571,
+    "bonus": 6
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "307": {
+   "round": 307,
+   "date": "2026-03-19",
+   "group": 1,
+   "number": "987645",
+   "bonus": "859127",
+   "winners": {
+    "1": 1,
+    "2": 5,
+    "3": 66,
+    "4": 746,
+    "5": 7199,
+    "6": 71399,
+    "7": 715275,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "306": {
+   "round": 306,
+   "date": "2026-03-12",
+   "group": 4,
+   "number": "545380",
+   "bonus": "394402",
+   "winners": {
+    "1": 2,
+    "2": 5,
+    "3": 67,
+    "4": 748,
+    "5": 7413,
+    "6": 71820,
+    "7": 718698,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "305": {
+   "round": 305,
+   "date": "2026-03-05",
+   "group": 2,
+   "number": "331316",
+   "bonus": "509988",
+   "winners": {
+    "1": 1,
+    "2": 0,
+    "3": 73,
+    "4": 753,
+    "5": 7335,
+    "6": 72202,
+    "7": 712213,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "304": {
+   "round": 304,
+   "date": "2026-02-26",
+   "group": 5,
+   "number": "234931",
+   "bonus": "438985",
+   "winners": {
+    "1": 2,
+    "2": 6,
+    "3": 80,
+    "4": 755,
+    "5": 7434,
+    "6": 72863,
+    "7": 723391,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "303": {
+   "round": 303,
+   "date": "2026-02-19",
+   "group": 4,
+   "number": "639566",
+   "bonus": "619136",
+   "winners": {
+    "1": 1,
+    "2": 4,
+    "3": 63,
+    "4": 672,
+    "5": 6703,
+    "6": 67060,
+    "7": 689777,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "302": {
+   "round": 302,
+   "date": "2026-02-12",
+   "group": 4,
+   "number": "639927",
+   "bonus": "055495",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 70,
+    "4": 773,
+    "5": 7545,
+    "6": 72949,
+    "7": 715117,
+    "bonus": 5
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "301": {
+   "round": 301,
+   "date": "2026-02-05",
+   "group": 4,
+   "number": "748559",
+   "bonus": "812029",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 71,
+    "4": 644,
+    "5": 6042,
+    "6": 65831,
+    "7": 651664,
+    "bonus": 6
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "300": {
+   "round": 300,
+   "date": "2026-01-29",
+   "group": 1,
+   "number": "455490",
+   "bonus": "428554",
+   "winners": {
+    "1": 1,
+    "2": 5,
+    "3": 68,
+    "4": 614,
+    "5": 6424,
+    "6": 63186,
+    "7": 639332,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "299": {
+   "round": 299,
+   "date": "2026-01-22",
+   "group": 2,
+   "number": "282945",
+   "bonus": "902252",
+   "winners": {
+    "1": 2,
+    "2": 6,
+    "3": 71,
+    "4": 617,
+    "5": 6431,
+    "6": 63895,
+    "7": 640270,
+    "bonus": 5
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "298": {
+   "round": 298,
+   "date": "2026-01-15",
+   "group": 3,
+   "number": "960211",
+   "bonus": "492845",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 78,
+    "4": 704,
+    "5": 6539,
+    "6": 62274,
+    "7": 630483,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "297": {
+   "round": 297,
+   "date": "2026-01-08",
+   "group": 5,
+   "number": "444163",
+   "bonus": "248825",
+   "winners": {
+    "1": 0,
+    "2": 0,
+    "3": 75,
+    "4": 689,
+    "5": 6062,
+    "6": 63586,
+    "7": 633782,
+    "bonus": 6
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "296": {
+   "round": 296,
+   "date": "2026-01-01",
+   "group": 1,
+   "number": "667975",
+   "bonus": "988431",
+   "winners": {
+    "1": 1,
+    "2": 4,
+    "3": 72,
+    "4": 641,
+    "5": 6438,
+    "6": 64323,
+    "7": 646899,
+    "bonus": 5
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "295": {
+   "round": 295,
+   "date": "2025-12-25",
+   "group": 3,
+   "number": "751272",
+   "bonus": "290334",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 68,
+    "4": 656,
+    "5": 5948,
+    "6": 63854,
+    "7": 629517,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "294": {
+   "round": 294,
+   "date": "2025-12-18",
+   "group": 1,
+   "number": "746186",
+   "bonus": "171023",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 69,
+    "4": 652,
+    "5": 6518,
+    "6": 61478,
+    "7": 612796,
+    "bonus": 5
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "293": {
+   "round": 293,
+   "date": "2025-12-11",
+   "group": 3,
+   "number": "650321",
+   "bonus": "510238",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 86,
+    "4": 642,
+    "5": 6015,
+    "6": 60333,
+    "7": 577937,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "292": {
+   "round": 292,
+   "date": "2025-12-04",
+   "group": 4,
+   "number": "971630",
+   "bonus": "140693",
+   "winners": {
+    "1": 1,
+    "2": 5,
+    "3": 52,
+    "4": 657,
+    "5": 5910,
+    "6": 58955,
+    "7": 569517,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "291": {
+   "round": 291,
+   "date": "2025-11-27",
+   "group": 4,
+   "number": "149309",
+   "bonus": "036179",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 55,
+    "4": 559,
+    "5": 5746,
+    "6": 57262,
+    "7": 588853,
+    "bonus": 6
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "290": {
+   "round": 290,
+   "date": "2025-11-20",
+   "group": 5,
+   "number": "200115",
+   "bonus": "694748",
+   "winners": {
+    "1": 0,
+    "2": 1,
+    "3": 35,
+    "4": 591,
+    "5": 5717,
+    "6": 61057,
+    "7": 577660,
+    "bonus": 9
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "289": {
+   "round": 289,
+   "date": "2025-11-13",
+   "group": 3,
+   "number": "585935",
+   "bonus": "853647",
+   "winners": {
+    "1": 2,
+    "2": 5,
+    "3": 73,
+    "4": 590,
+    "5": 6283,
+    "6": 60170,
+    "7": 600843,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "288": {
+   "round": 288,
+   "date": "2025-11-06",
+   "group": 5,
+   "number": "112703",
+   "bonus": "598143",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 86,
+    "4": 565,
+    "5": 6143,
+    "6": 59097,
+    "7": 603739,
+    "bonus": 10
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
+  "287": {
+   "round": 287,
+   "date": "2025-10-30",
+   "group": 5,
+   "number": "614749",
+   "bonus": "435160",
+   "winners": {
+    "1": 1,
+    "2": 6,
+    "3": 50,
+    "4": 632,
+    "5": 6160,
+    "6": 60492,
+    "7": 608342,
+    "bonus": 5
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  }
+ }
+}

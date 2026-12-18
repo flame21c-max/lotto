@@ -1,0 +1,2827 @@
+{
+ "kind": "lotto",
+ "updated_at": "2026-12-18T10:08:43+09:00",
+ "latest_round": 1254,
+ "rounds": {
+  "1254": {
+   "round": 1254,
+   "date": "2026-12-12",
+   "numbers": [
+    24,
+    33,
+    36,
+    39,
+    41,
+    43
+   ],
+   "bonus": 23,
+   "prizes": {
+    "1": {
+     "amount": 1465062394,
+     "winners": 20
+    },
+    "2": {
+     "amount": 65993802,
+     "winners": 74
+    },
+    "3": {
+     "amount": 1596973,
+     "winners": 3058
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 148633
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2515062
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1253": {
+   "round": 1253,
+   "date": "2026-12-05",
+   "numbers": [
+    6,
+    12,
+    16,
+    20,
+    32,
+    41
+   ],
+   "bonus": 18,
+   "prizes": {
+    "1": {
+     "amount": 1681434985,
+     "winners": 16
+    },
+    "2": {
+     "amount": 50380075,
+     "winners": 89
+    },
+    "3": {
+     "amount": 1180265,
+     "winners": 3799
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 167446
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2664568
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1252": {
+   "round": 1252,
+   "date": "2026-11-28",
+   "numbers": [
+    9,
+    19,
+    23,
+    28,
+    33,
+    44
+   ],
+   "bonus": 43,
+   "prizes": {
+    "1": {
+     "amount": 1759099758,
+     "winners": 16
+    },
+    "2": {
+     "amount": 55844437,
+     "winners": 84
+    },
+    "3": {
+     "amount": 1266451,
+     "winners": 3704
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 166907
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2692452
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1251": {
+   "round": 1251,
+   "date": "2026-11-21",
+   "numbers": [
+    14,
+    18,
+    19,
+    29,
+    40,
+    45
+   ],
+   "bonus": 1,
+   "prizes": {
+    "1": {
+     "amount": 2068843286,
+     "winners": 14
+    },
+    "2": {
+     "amount": 50284386,
+     "winners": 96
+    },
+    "3": {
+     "amount": 1693196,
+     "winners": 2851
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 146963
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2505977
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1250": {
+   "round": 1250,
+   "date": "2026-11-14",
+   "numbers": [
+    1,
+    5,
+    18,
+    23,
+    27,
+    28
+   ],
+   "bonus": 8,
+   "prizes": {
+    "1": {
+     "amount": 3103164459,
+     "winners": 9
+    },
+    "2": {
+     "amount": 46547467,
+     "winners": 100
+    },
+    "3": {
+     "amount": 1491906,
+     "winners": 3120
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 156721
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2658318
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1249": {
+   "round": 1249,
+   "date": "2026-11-07",
+   "numbers": [
+    2,
+    11,
+    16,
+    25,
+    34,
+    35
+   ],
+   "bonus": 14,
+   "prizes": {
+    "1": {
+     "amount": 2025045509,
+     "winners": 14
+    },
+    "2": {
+     "amount": 50807594,
+     "winners": 93
+    },
+    "3": {
+     "amount": 1331016,
+     "winners": 3550
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 162101
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2634961
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1248": {
+   "round": 1248,
+   "date": "2026-10-31",
+   "numbers": [
+    16,
+    18,
+    27,
+    36,
+    38,
+    42
+   ],
+   "bonus": 22,
+   "prizes": {
+    "1": {
+     "amount": 1933658450,
+     "winners": 15
+    },
+    "2": {
+     "amount": 53122485,
+     "winners": 91
+    },
+    "3": {
+     "amount": 1480597,
+     "winners": 3265
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 167745
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2723467
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1247": {
+   "round": 1247,
+   "date": "2026-10-24",
+   "numbers": [
+    8,
+    14,
+    21,
+    22,
+    42,
+    45
+   ],
+   "bonus": 24,
+   "prizes": {
+    "1": {
+     "amount": 3637439250,
+     "winners": 8
+    },
+    "2": {
+     "amount": 65539446,
+     "winners": 74
+    },
+    "3": {
+     "amount": 1625853,
+     "winners": 2983
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 154703
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2591204
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1246": {
+   "round": 1246,
+   "date": "2026-10-17",
+   "numbers": [
+    16,
+    22,
+    23,
+    24,
+    27,
+    28
+   ],
+   "bonus": 6,
+   "prizes": {
+    "1": {
+     "amount": 1881025430,
+     "winners": 16
+    },
+    "2": {
+     "amount": 78376060,
+     "winners": 64
+    },
+    "3": {
+     "amount": 1497334,
+     "winners": 3350
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 155108
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2608922
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1245": {
+   "round": 1245,
+   "date": "2026-10-10",
+   "numbers": [
+    4,
+    5,
+    25,
+    28,
+    32,
+    42
+   ],
+   "bonus": 12,
+   "prizes": {
+    "1": {
+     "amount": 3006515775,
+     "winners": 10
+    },
+    "2": {
+     "amount": 55064392,
+     "winners": 91
+    },
+    "3": {
+     "amount": 1615365,
+     "winners": 3102
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 163177
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2786728
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1244": {
+   "round": 1244,
+   "date": "2026-10-03",
+   "numbers": [
+    1,
+    13,
+    18,
+    26,
+    34,
+    38
+   ],
+   "bonus": 25,
+   "prizes": {
+    "1": {
+     "amount": 1604686625,
+     "winners": 18
+    },
+    "2": {
+     "amount": 60175749,
+     "winners": 80
+    },
+    "3": {
+     "amount": 1290287,
+     "winners": 3731
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 179216
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2848954
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1243": {
+   "round": 1243,
+   "date": "2026-09-26",
+   "numbers": [
+    9,
+    18,
+    24,
+    38,
+    43,
+    44
+   ],
+   "bonus": 35,
+   "prizes": {
+    "1": {
+     "amount": 2592525282,
+     "winners": 12
+    },
+    "2": {
+     "amount": 45087397,
+     "winners": 115
+    },
+    "3": {
+     "amount": 1443902,
+     "winners": 3591
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 174306
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2853501
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1242": {
+   "round": 1242,
+   "date": "2026-09-19",
+   "numbers": [
+    2,
+    4,
+    10,
+    16,
+    31,
+    41
+   ],
+   "bonus": 9,
+   "prizes": {
+    "1": {
+     "amount": 3281029250,
+     "winners": 9
+    },
+    "2": {
+     "amount": 47322538,
+     "winners": 104
+    },
+    "3": {
+     "amount": 1535105,
+     "winners": 3206
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 165377
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2729145
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1241": {
+   "round": 1241,
+   "date": "2026-09-12",
+   "numbers": [
+    7,
+    13,
+    16,
+    23,
+    24,
+    43
+   ],
+   "bonus": 9,
+   "prizes": {
+    "1": {
+     "amount": 1628391980,
+     "winners": 18
+    },
+    "2": {
+     "amount": 54279733,
+     "winners": 90
+    },
+    "3": {
+     "amount": 1501284,
+     "winners": 3254
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 165086
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2724667
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1240": {
+   "round": 1240,
+   "date": "2026-09-05",
+   "numbers": [
+    11,
+    13,
+    19,
+    20,
+    31,
+    44
+   ],
+   "bonus": 27,
+   "prizes": {
+    "1": {
+     "amount": 1791817758,
+     "winners": 16
+    },
+    "2": {
+     "amount": 61258727,
+     "winners": 78
+    },
+    "3": {
+     "amount": 1547840,
+     "winners": 3087
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 155202
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2619423
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1239": {
+   "round": 1239,
+   "date": "2026-08-29",
+   "numbers": [
+    11,
+    13,
+    22,
+    32,
+    33,
+    36
+   ],
+   "bonus": 8,
+   "prizes": {
+    "1": {
+     "amount": 2214789375,
+     "winners": 13
+    },
+    "2": {
+     "amount": 67587470,
+     "winners": 71
+    },
+    "3": {
+     "amount": 1557518,
+     "winners": 3081
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 152825
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2570542
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1238": {
+   "round": 1238,
+   "date": "2026-08-22",
+   "numbers": [
+    2,
+    13,
+    18,
+    32,
+    38,
+    42
+   ],
+   "bonus": 22,
+   "prizes": {
+    "1": {
+     "amount": 1197258718,
+     "winners": 23
+    },
+    "2": {
+     "amount": 54636807,
+     "winners": 84
+    },
+    "3": {
+     "amount": 1418700,
+     "winners": 3235
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 156141
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2549183
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1237": {
+   "round": 1237,
+   "date": "2026-08-15",
+   "numbers": [
+    10,
+    20,
+    23,
+    34,
+    37,
+    40
+   ],
+   "bonus": 36,
+   "prizes": {
+    "1": {
+     "amount": 1214932680,
+     "winners": 23
+    },
+    "2": {
+     "amount": 62096560,
+     "winners": 75
+    },
+    "3": {
+     "amount": 1243590,
+     "winners": 3745
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 172132
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2663409
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1236": {
+   "round": 1236,
+   "date": "2026-08-08",
+   "numbers": [
+    12,
+    18,
+    21,
+    29,
+    34,
+    38
+   ],
+   "bonus": 10,
+   "prizes": {
+    "1": {
+     "amount": 2441919375,
+     "winners": 11
+    },
+    "2": {
+     "amount": 53295860,
+     "winners": 84
+    },
+    "3": {
+     "amount": 1328049,
+     "winners": 3371
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 161927
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2624850
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1235": {
+   "round": 1235,
+   "date": "2026-08-01",
+   "numbers": [
+    6,
+    7,
+    11,
+    15,
+    39,
+    43
+   ],
+   "bonus": 20,
+   "prizes": {
+    "1": {
+     "amount": 3090961625,
+     "winners": 9
+    },
+    "2": {
+     "amount": 56541981,
+     "winners": 82
+    },
+    "3": {
+     "amount": 1621701,
+     "winners": 2859
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 154048
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2585719
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1234": {
+   "round": 1234,
+   "date": "2026-07-25",
+   "numbers": [
+    1,
+    15,
+    19,
+    31,
+    35,
+    43
+   ],
+   "bonus": 27,
+   "prizes": {
+    "1": {
+     "amount": 1595129563,
+     "winners": 18
+    },
+    "2": {
+     "amount": 67399841,
+     "winners": 71
+    },
+    "3": {
+     "amount": 1603146,
+     "winners": 2985
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 146684
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2475581
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1233": {
+   "round": 1233,
+   "date": "2026-07-18",
+   "numbers": [
+    2,
+    7,
+    20,
+    25,
+    37,
+    40
+   ],
+   "bonus": 29,
+   "prizes": {
+    "1": {
+     "amount": 837965396,
+     "winners": 31
+    },
+    "2": {
+     "amount": 56966946,
+     "winners": 76
+    },
+    "3": {
+     "amount": 975550,
+     "winners": 4438
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 185487
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2833927
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1232": {
+   "round": 1232,
+   "date": "2026-07-11",
+   "numbers": [
+    12,
+    15,
+    19,
+    22,
+    24,
+    36
+   ],
+   "bonus": 3,
+   "prizes": {
+    "1": {
+     "amount": 2533260819,
+     "winners": 11
+    },
+    "2": {
+     "amount": 50481647,
+     "winners": 92
+    },
+    "3": {
+     "amount": 1556405,
+     "winners": 2984
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 149349
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2539242
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1231": {
+   "round": 1231,
+   "date": "2026-07-04",
+   "numbers": [
+    4,
+    13,
+    14,
+    18,
+    31,
+    38
+   ],
+   "bonus": 15,
+   "prizes": {
+    "1": {
+     "amount": 1652990074,
+     "winners": 17
+    },
+    "2": {
+     "amount": 50907303,
+     "winners": 92
+    },
+    "3": {
+     "amount": 1406871,
+     "winners": 3329
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 162821
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2686693
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1230": {
+   "round": 1230,
+   "date": "2026-06-27",
+   "numbers": [
+    3,
+    8,
+    9,
+    22,
+    28,
+    42
+   ],
+   "bonus": 45,
+   "prizes": {
+    "1": {
+     "amount": 1771357196,
+     "winners": 16
+    },
+    "2": {
+     "amount": 52484658,
+     "winners": 90
+    },
+    "3": {
+     "amount": 1415953,
+     "winners": 3336
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 168902
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2770957
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1229": {
+   "round": 1229,
+   "date": "2026-06-20",
+   "numbers": [
+    12,
+    13,
+    29,
+    34,
+    37,
+    42
+   ],
+   "bonus": 16,
+   "prizes": {
+    "1": {
+     "amount": 3519759000,
+     "winners": 8
+    },
+    "2": {
+     "amount": 52730472,
+     "winners": 89
+    },
+    "3": {
+     "amount": 1604449,
+     "winners": 2925
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 152290
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2583834
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1228": {
+   "round": 1228,
+   "date": "2026-06-13",
+   "numbers": [
+    24,
+    29,
+    30,
+    31,
+    35,
+    44
+   ],
+   "bonus": 1,
+   "prizes": {
+    "1": {
+     "amount": 2698334421,
+     "winners": 11
+    },
+    "2": {
+     "amount": 59601765,
+     "winners": 83
+    },
+    "3": {
+     "amount": 1744340,
+     "winners": 2836
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 147604
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2514073
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1227": {
+   "round": 1227,
+   "date": "2026-06-06",
+   "numbers": [
+    1,
+    14,
+    16,
+    34,
+    41,
+    44
+   ],
+   "bonus": 13,
+   "prizes": {
+    "1": {
+     "amount": 2674808455,
+     "winners": 11
+    },
+    "2": {
+     "amount": 70054508,
+     "winners": 70
+    },
+    "3": {
+     "amount": 1612037,
+     "winners": 3042
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 151881
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2523341
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1226": {
+   "round": 1226,
+   "date": "2026-05-30",
+   "numbers": [
+    4,
+    6,
+    13,
+    17,
+    26,
+    28
+   ],
+   "bonus": 41,
+   "prizes": {
+    "1": {
+     "amount": 2815230113,
+     "winners": 10
+    },
+    "2": {
+     "amount": 62560670,
+     "winners": 75
+    },
+    "3": {
+     "amount": 1319104,
+     "winners": 3557
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 171525
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2803464
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1225": {
+   "round": 1225,
+   "date": "2026-05-23",
+   "numbers": [
+    8,
+    9,
+    19,
+    25,
+    41,
+    42
+   ],
+   "bonus": 33,
+   "prizes": {
+    "1": {
+     "amount": 2228133087,
+     "winners": 13
+    },
+    "2": {
+     "amount": 63521338,
+     "winners": 76
+    },
+    "3": {
+     "amount": 1448432,
+     "winners": 3333
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 161090
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2705194
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1224": {
+   "round": 1224,
+   "date": "2026-05-16",
+   "numbers": [
+    9,
+    18,
+    21,
+    27,
+    44,
+    45
+   ],
+   "bonus": 28,
+   "prizes": {
+    "1": {
+     "amount": 2414855250,
+     "winners": 12
+    },
+    "2": {
+     "amount": 68995865,
+     "winners": 70
+    },
+    "3": {
+     "amount": 1431874,
+     "winners": 3373
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 166726
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2716244
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1223": {
+   "round": 1223,
+   "date": "2026-05-09",
+   "numbers": [
+    16,
+    18,
+    20,
+    32,
+    33,
+    39
+   ],
+   "bonus": 26,
+   "prizes": {
+    "1": {
+     "amount": 1857554133,
+     "winners": 16
+    },
+    "2": {
+     "amount": 48092017,
+     "winners": 103
+    },
+    "3": {
+     "amount": 1423005,
+     "winners": 3481
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 161967
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2716882
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1222": {
+   "round": 1222,
+   "date": "2026-05-02",
+   "numbers": [
+    4,
+    11,
+    17,
+    22,
+    32,
+    41
+   ],
+   "bonus": 34,
+   "prizes": {
+    "1": {
+     "amount": 1202986844,
+     "winners": 24
+    },
+    "2": {
+     "amount": 41843021,
+     "winners": 115
+    },
+    "3": {
+     "amount": 1179110,
+     "winners": 4081
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 182844
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2896800
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1221": {
+   "round": 1221,
+   "date": "2026-04-25",
+   "numbers": [
+    6,
+    13,
+    18,
+    28,
+    30,
+    36
+   ],
+   "bonus": 9,
+   "prizes": {
+    "1": {
+     "amount": 1830801165,
+     "winners": 16
+    },
+    "2": {
+     "amount": 50855588,
+     "winners": 96
+    },
+    "3": {
+     "amount": 1408986,
+     "winners": 3465
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 174082
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2745724
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1220": {
+   "round": 1220,
+   "date": "2026-04-18",
+   "numbers": [
+    2,
+    22,
+    25,
+    28,
+    34,
+    43
+   ],
+   "bonus": 16,
+   "prizes": {
+    "1": {
+     "amount": 2114514161,
+     "winners": 14
+    },
+    "2": {
+     "amount": 58045487,
+     "winners": 85
+    },
+    "3": {
+     "amount": 1545698,
+     "winners": 3192
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 161279
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2688906
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1219": {
+   "round": 1219,
+   "date": "2026-04-11",
+   "numbers": [
+    1,
+    2,
+    15,
+    28,
+    39,
+    45
+   ],
+   "bonus": 31,
+   "prizes": {
+    "1": {
+     "amount": 2508232844,
+     "winners": 12
+    },
+    "2": {
+     "amount": 65148906,
+     "winners": 77
+    },
+    "3": {
+     "amount": 1629252,
+     "winners": 3079
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 150733
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2560905
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1218": {
+   "round": 1218,
+   "date": "2026-04-04",
+   "numbers": [
+    3,
+    28,
+    31,
+    32,
+    42,
+    45
+   ],
+   "bonus": 25,
+   "prizes": {
+    "1": {
+     "amount": 1714482042,
+     "winners": 18
+    },
+    "2": {
+     "amount": 64293077,
+     "winners": 80
+    },
+    "3": {
+     "amount": 1780356,
+     "winners": 2889
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 150326
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2600819
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1217": {
+   "round": 1217,
+   "date": "2026-03-28",
+   "numbers": [
+    8,
+    10,
+    15,
+    20,
+    29,
+    31
+   ],
+   "bonus": 41,
+   "prizes": {
+    "1": {
+     "amount": 2179738018,
+     "winners": 14
+    },
+    "2": {
+     "amount": 59835946,
+     "winners": 85
+    },
+    "3": {
+     "amount": 1520950,
+     "winners": 3344
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 163563
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2742207
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1216": {
+   "round": 1216,
+   "date": "2026-03-21",
+   "numbers": [
+    3,
+    10,
+    14,
+    15,
+    23,
+    24
+   ],
+   "bonus": 25,
+   "prizes": {
+    "1": {
+     "amount": 2148654000,
+     "winners": 14
+    },
+    "2": {
+     "amount": 57626736,
+     "winners": 87
+    },
+    "3": {
+     "amount": 1576085,
+     "winners": 3181
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 168089
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2853121
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1215": {
+   "round": 1215,
+   "date": "2026-03-14",
+   "numbers": [
+    13,
+    15,
+    19,
+    21,
+    44,
+    45
+   ],
+   "bonus": 39,
+   "prizes": {
+    "1": {
+     "amount": 1998542133,
+     "winners": 16
+    },
+    "2": {
+     "amount": 70124286,
+     "winners": 76
+    },
+    "3": {
+     "amount": 1708156,
+     "winners": 3120
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 153024
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2640357
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1214": {
+   "round": 1214,
+   "date": "2026-03-07",
+   "numbers": [
+    10,
+    15,
+    19,
+    27,
+    30,
+    33
+   ],
+   "bonus": 14,
+   "prizes": {
+    "1": {
+     "amount": 2431577188,
+     "winners": 12
+    },
+    "2": {
+     "amount": 49122772,
+     "winners": 99
+    },
+    "3": {
+     "amount": 1344156,
+     "winners": 3618
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 177889
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2921649
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1213": {
+   "round": 1213,
+   "date": "2026-02-28",
+   "numbers": [
+    5,
+    11,
+    25,
+    27,
+    36,
+    38
+   ],
+   "bonus": 2,
+   "prizes": {
+    "1": {
+     "amount": 1740011646,
+     "winners": 18
+    },
+    "2": {
+     "amount": 47454864,
+     "winners": 110
+    },
+    "3": {
+     "amount": 1401728,
+     "winners": 3724
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 180063
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2958422
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1212": {
+   "round": 1212,
+   "date": "2026-02-21",
+   "numbers": [
+    5,
+    8,
+    25,
+    31,
+    41,
+    44
+   ],
+   "bonus": 45,
+   "prizes": {
+    "1": {
+     "amount": 2654089032,
+     "winners": 12
+    },
+    "2": {
+     "amount": 67192128,
+     "winners": 79
+    },
+    "3": {
+     "amount": 1524463,
+     "winners": 3482
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 175609
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2923618
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1211": {
+   "round": 1211,
+   "date": "2026-02-14",
+   "numbers": [
+    23,
+    26,
+    27,
+    35,
+    38,
+    40
+   ],
+   "bonus": 10,
+   "prizes": {
+    "1": {
+     "amount": 2370956036,
+     "winners": 14
+    },
+    "2": {
+     "amount": 64328265,
+     "winners": 86
+    },
+    "3": {
+     "amount": 1660334,
+     "winners": 3332
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 174056
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2902451
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1210": {
+   "round": 1210,
+   "date": "2026-02-07",
+   "numbers": [
+    1,
+    7,
+    9,
+    17,
+    27,
+    38
+   ],
+   "bonus": 31,
+   "prizes": {
+    "1": {
+     "amount": 1102298407,
+     "winners": 24
+    },
+    "2": {
+     "amount": 28818259,
+     "winners": 153
+    },
+    "3": {
+     "amount": 948418,
+     "winners": 4649
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 211663
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 3139766
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1209": {
+   "round": 1209,
+   "date": "2026-01-31",
+   "numbers": [
+    2,
+    17,
+    20,
+    35,
+    37,
+    39
+   ],
+   "bonus": 24,
+   "prizes": {
+    "1": {
+     "amount": 1371910466,
+     "winners": 22
+    },
+    "2": {
+     "amount": 68908745,
+     "winners": 73
+    },
+    "3": {
+     "amount": 1601509,
+     "winners": 3141
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 163147
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2724028
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1208": {
+   "round": 1208,
+   "date": "2026-01-24",
+   "numbers": [
+    6,
+    27,
+    30,
+    36,
+    38,
+    42
+   ],
+   "bonus": 25,
+   "prizes": {
+    "1": {
+     "amount": 5001713625,
+     "winners": 6
+    },
+    "2": {
+     "amount": 73554613,
+     "winners": 68
+    },
+    "3": {
+     "amount": 1705906,
+     "winners": 2932
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 149359
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2544535
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1207": {
+   "round": 1207,
+   "date": "2026-01-17",
+   "numbers": [
+    10,
+    22,
+    24,
+    27,
+    38,
+    45
+   ],
+   "bonus": 11,
+   "prizes": {
+    "1": {
+     "amount": 1733202949,
+     "winners": 17
+    },
+    "2": {
+     "amount": 57101648,
+     "winners": 86
+    },
+    "3": {
+     "amount": 1459359,
+     "winners": 3365
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 168020
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2756042
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1206": {
+   "round": 1206,
+   "date": "2026-01-10",
+   "numbers": [
+    1,
+    3,
+    17,
+    26,
+    27,
+    42
+   ],
+   "bonus": 23,
+   "prizes": {
+    "1": {
+     "amount": 1868807000,
+     "winners": 15
+    },
+    "2": {
+     "amount": 63135372,
+     "winners": 74
+    },
+    "3": {
+     "amount": 1403430,
+     "winners": 3329
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 172867
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2897371
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1205": {
+   "round": 1205,
+   "date": "2026-01-03",
+   "numbers": [
+    1,
+    4,
+    16,
+    23,
+    31,
+    41
+   ],
+   "bonus": 2,
+   "prizes": {
+    "1": {
+     "amount": 3226386263,
+     "winners": 10
+    },
+    "2": {
+     "amount": 55436191,
+     "winners": 97
+    },
+    "3": {
+     "amount": 1542545,
+     "winners": 3486
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 174740
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2915978
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1204": {
+   "round": 1204,
+   "date": "2025-12-27",
+   "numbers": [
+    8,
+    16,
+    28,
+    30,
+    31,
+    44
+   ],
+   "bonus": 27,
+   "prizes": {
+    "1": {
+     "amount": 1661007688,
+     "winners": 18
+    },
+    "2": {
+     "amount": 52452875,
+     "winners": 95
+    },
+    "3": {
+     "amount": 1482602,
+     "winners": 3361
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 164919
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2753835
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1203": {
+   "round": 1203,
+   "date": "2025-12-20",
+   "numbers": [
+    3,
+    6,
+    18,
+    29,
+    35,
+    39
+   ],
+   "bonus": 24,
+   "prizes": {
+    "1": {
+     "amount": 1368060733,
+     "winners": 21
+    },
+    "2": {
+     "amount": 40578073,
+     "winners": 118
+    },
+    "3": {
+     "amount": 1334508,
+     "winners": 3588
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 171960
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2784823
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1202": {
+   "round": 1202,
+   "date": "2025-12-13",
+   "numbers": [
+    5,
+    12,
+    21,
+    33,
+    37,
+    40
+   ],
+   "bonus": 7,
+   "prizes": {
+    "1": {
+     "amount": 1920410813,
+     "winners": 14
+    },
+    "2": {
+     "amount": 41109712,
+     "winners": 109
+    },
+    "3": {
+     "amount": 1190478,
+     "winners": 3764
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 180212
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2723770
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1201": {
+   "round": 1201,
+   "date": "2025-12-06",
+   "numbers": [
+    7,
+    9,
+    24,
+    27,
+    35,
+    36
+   ],
+   "bonus": 37,
+   "prizes": {
+    "1": {
+     "amount": 1414555718,
+     "winners": 19
+    },
+    "2": {
+     "amount": 53326506,
+     "winners": 84
+    },
+    "3": {
+     "amount": 1348819,
+     "winners": 3321
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 166050
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2711377
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1200": {
+   "round": 1200,
+   "date": "2025-11-29",
+   "numbers": [
+    1,
+    2,
+    4,
+    16,
+    20,
+    32
+   ],
+   "bonus": 45,
+   "prizes": {
+    "1": {
+     "amount": 2357299875,
+     "winners": 12
+    },
+    "2": {
+     "amount": 58932497,
+     "winners": 80
+    },
+    "3": {
+     "amount": 1315458,
+     "winners": 3584
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 161754
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2673060
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1199": {
+   "round": 1199,
+   "date": "2025-11-22",
+   "numbers": [
+    16,
+    24,
+    25,
+    30,
+    31,
+    32
+   ],
+   "bonus": 7,
+   "prizes": {
+    "1": {
+     "amount": 1695609839,
+     "winners": 17
+    },
+    "2": {
+     "amount": 64056372,
+     "winners": 75
+    },
+    "3": {
+     "amount": 1371070,
+     "winners": 3504
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 157073
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2604985
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1198": {
+   "round": 1198,
+   "date": "2025-11-15",
+   "numbers": [
+    26,
+    30,
+    33,
+    38,
+    39,
+    41
+   ],
+   "bonus": 21,
+   "prizes": {
+    "1": {
+     "amount": 2953686638,
+     "winners": 10
+    },
+    "2": {
+     "amount": 63112963,
+     "winners": 78
+    },
+    "3": {
+     "amount": 1582898,
+     "winners": 3110
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 155228
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2591974
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1197": {
+   "round": 1197,
+   "date": "2025-11-08",
+   "numbers": [
+    1,
+    5,
+    7,
+    26,
+    28,
+    43
+   ],
+   "bonus": 30,
+   "prizes": {
+    "1": {
+     "amount": 2205089827,
+     "winners": 13
+    },
+    "2": {
+     "amount": 64563441,
+     "winners": 74
+    },
+    "3": {
+     "amount": 1547683,
+     "winners": 3087
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 162871
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2751422
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1196": {
+   "round": 1196,
+   "date": "2025-11-01",
+   "numbers": [
+    8,
+    12,
+    15,
+    29,
+    40,
+    45
+   ],
+   "bonus": 14,
+   "prizes": {
+    "1": {
+     "amount": 2001627550,
+     "winners": 15
+    },
+    "2": {
+     "amount": 53234776,
+     "winners": 94
+    },
+    "3": {
+     "amount": 1763860,
+     "winners": 2837
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 153894
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2619093
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  },
+  "1195": {
+   "round": 1195,
+   "date": "2025-10-25",
+   "numbers": [
+    3,
+    15,
+    27,
+    33,
+    34,
+    36
+   ],
+   "bonus": 37,
+   "prizes": {
+    "1": {
+     "amount": 2939186738,
+     "winners": 10
+    },
+    "2": {
+     "amount": 56960984,
+     "winners": 86
+    },
+    "3": {
+     "amount": 1467979,
+     "winners": 3337
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 165621
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 2797760
+    }
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "ok"
+  }
+ }
+}
