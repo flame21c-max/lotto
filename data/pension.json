@@ -1,6 +1,6 @@
 {
  "kind": "pension",
- "updated_at": "2026-12-20T01:58:25+09:00",
+ "updated_at": "2026-12-20T13:45:16+09:00",
  "latest_round": 346,
  "prize_table": {
   "1": {
@@ -64,12 +64,14 @@
     "7": 638794,
     "bonus": 9
    },
-   "status": "provisional",
+   "status": "confirmed",
    "sources": {
     "official": true,
-    "naver": false
+    "naver": true
    },
-   "agree": [],
+   "agree": [
+    "naver"
+   ],
    "disagree": []
   },
   "345": {
