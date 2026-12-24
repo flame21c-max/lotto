@@ -1,7 +1,7 @@
 {
  "kind": "pension",
- "updated_at": "2026-12-20T13:45:16+09:00",
- "latest_round": 346,
+ "updated_at": "2026-12-25T02:26:57+09:00",
+ "latest_round": 347,
  "prize_table": {
   "1": {
    "label": "1등",
@@ -48,6 +48,32 @@
   }
  },
  "rounds": {
+  "347": {
+   "round": 347,
+   "date": "2026-12-24",
+   "group": 5,
+   "number": "329786",
+   "bonus": "080077",
+   "winners": {
+    "1": 2,
+    "2": 8,
+    "3": 71,
+    "4": 678,
+    "5": 6903,
+    "6": 65523,
+    "7": 652132,
+    "bonus": 1
+   },
+   "status": "confirmed",
+   "sources": {
+    "official": true,
+    "naver": true
+   },
+   "agree": [
+    "naver"
+   ],
+   "disagree": []
+  },
   "346": {
    "round": 346,
    "date": "2026-12-17",
@@ -1571,32 +1597,6 @@
     "6": 59097,
     "7": 603739,
     "bonus": 10
-   },
-   "status": "confirmed",
-   "sources": {
-    "official": true,
-    "naver": true
-   },
-   "agree": [
-    "naver"
-   ],
-   "disagree": []
-  },
-  "287": {
-   "round": 287,
-   "date": "2025-10-30",
-   "group": 5,
-   "number": "614749",
-   "bonus": "435160",
-   "winners": {
-    "1": 1,
-    "2": 6,
-    "3": 50,
-    "4": 632,
-    "5": 6160,
-    "6": 60492,
-    "7": 608342,
-    "bonus": 5
    },
    "status": "confirmed",
    "sources": {
