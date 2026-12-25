@@ -1,6 +1,6 @@
 {
  "kind": "pension",
- "updated_at": "2026-12-25T02:26:57+09:00",
+ "updated_at": "2026-12-25T14:50:13+09:00",
  "latest_round": 347,
  "prize_table": {
   "1": {
@@ -54,16 +54,7 @@
    "group": 5,
    "number": "329786",
    "bonus": "080077",
-   "winners": {
-    "1": 2,
-    "2": 8,
-    "3": 71,
-    "4": 678,
-    "5": 6903,
-    "6": 65523,
-    "7": 652132,
-    "bonus": 1
-   },
+   "winners": null,
    "status": "confirmed",
    "sources": {
     "official": true,
