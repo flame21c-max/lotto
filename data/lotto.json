@@ -1,6 +1,6 @@
 {
  "kind": "lotto",
- "updated_at": "2026-12-27T02:39:08+09:00",
+ "updated_at": "2026-12-27T14:29:38+09:00",
  "latest_round": 1256,
  "rounds": {
   "1256": {
@@ -37,15 +37,17 @@
      "winners": 2729927
     }
    },
-   "status": "provisional",
+   "status": "confirmed",
    "sources": {
     "official": true,
-    "naver": false,
+    "naver": true,
     "smok95": false
    },
-   "agree": [],
+   "agree": [
+    "naver"
+   ],
    "disagree": [],
-   "prize_check": "unchecked"
+   "prize_check": "ok"
   },
   "1255": {
    "round": 1255,
