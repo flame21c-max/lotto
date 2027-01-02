@@ -1,8 +1,55 @@
 {
  "kind": "lotto",
- "updated_at": "2027-01-01T15:38:57+09:00",
- "latest_round": 1256,
+ "updated_at": "2027-01-03T03:17:27+09:00",
+ "latest_round": 1257,
  "rounds": {
+  "1257": {
+   "round": 1257,
+   "date": null,
+   "numbers": [
+    3,
+    6,
+    15,
+    25,
+    35,
+    42
+   ],
+   "bonus": 21,
+   "prizes": {
+    "1": {
+     "amount": 3171148650,
+     "winners": 10
+    },
+    "2": {
+     "amount": 69542734,
+     "winners": 76
+    },
+    "3": {
+     "amount": 1345875,
+     "winners": 3927
+    },
+    "4": {
+     "amount": 50000,
+     "winners": 187138
+    },
+    "5": {
+     "amount": 5000,
+     "winners": 3028051
+    }
+   },
+   "status": "provisional",
+   "sources": {
+    "official": false,
+    "naver": true,
+    "smok95": true
+   },
+   "agree": [
+    "naver",
+    "smok95"
+   ],
+   "disagree": [],
+   "prize_check": "unchecked"
+  },
   "1256": {
    "round": 1256,
    "date": "2026-12-26",
@@ -2761,53 +2808,6 @@
     "5": {
      "amount": 5000,
      "winners": 2591974
-    }
-   },
-   "status": "confirmed",
-   "sources": {
-    "official": true,
-    "naver": true,
-    "smok95": true
-   },
-   "agree": [
-    "naver",
-    "smok95"
-   ],
-   "disagree": [],
-   "prize_check": "ok"
-  },
-  "1197": {
-   "round": 1197,
-   "date": "2025-11-08",
-   "numbers": [
-    1,
-    5,
-    7,
-    26,
-    28,
-    43
-   ],
-   "bonus": 30,
-   "prizes": {
-    "1": {
-     "amount": 2205089827,
-     "winners": 13
-    },
-    "2": {
-     "amount": 64563441,
-     "winners": 74
-    },
-    "3": {
-     "amount": 1547683,
-     "winners": 3087
-    },
-    "4": {
-     "amount": 50000,
-     "winners": 162871
-    },
-    "5": {
-     "amount": 5000,
-     "winners": 2751422
     }
    },
    "status": "confirmed",
